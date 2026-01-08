@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Cab Pooling</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Student Cab Pooling System</h2>
+    <p>Find students going to the same destination and split cab costs.</p>
+
+    <input id="name" placeholder="Your Name">
+    <input id="destination" placeholder="Destination (e.g. Andheri)">
+    <input id="time" placeholder="Time Slot (e.g. 6–7 PM)">
+    <input id="cost" type="number" placeholder="Total Cab Cost">
+
+    <button onclick="addTrip()">Add Trip</button>
+
+    <h3>Pooling Options</h3>
+    <div id="results"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
